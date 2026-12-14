@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/fern-yml.json
+# Beta / dev fixture site for Fern Editor e2e tests. Org + instance are the dev (beta) ones.
+# Publish with the beta channel (fern beta docs publish) using a DEV FERN_TOKEN, or connect in
+# dashboard-dev.buildwithfern.com. Prod has its own repo (fern-editor-e2e-fixtures).
+org: fern-editor-smoke-test-beta
+
+docs:
+  instances:
+    - url: fern-editor-smoke-test-beta.docs.dev.buildwithfern.com
+  title: Editor e2e fixtures
+  navigation:
+    - page: Unknown MDX
+      path: ./fern/pages/unknown-mdx.mdx
+      slug: unknown-mdx
+    - page: Runnable Endpoint
+      path: ./fern/pages/runnable-endpoint.mdx
+      slug: runnable-endpoint
+    - page: FAQ Snippet
+      path: ./fern/pages/faq-snippet.mdx
+      slug: faq-snippet
+    - page: Hidden Page
+      path: ./fern/pages/hidden-page.mdx
+      slug: hidden-page
+      hidden: true
+    - page: Long Page
+      path: ./fern/pages/long-page.mdx
+      slug: long-page
+    - page: XSS Payload
+      path: ./fern/pages/xss-payload.mdx
+      slug: xss-payload
