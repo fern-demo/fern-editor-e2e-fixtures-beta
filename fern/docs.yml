@@ -1,52 +1,29 @@
 # yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+# Beta fixtures for Fern Editor e2e tests. Mirrors the prod repo (fern-editor-e2e-fixtures),
+# one page per test case. Published by .github/workflows/publish-docs.yml (fern-beta generate --docs).
 
 instances:
   - url: fern-editor-smoke-test-beta.docs.dev.buildwithfern.com
-title: fern-editor-smoke-test-beta | Documentation
-layout:
-  searchbar-placement: sidebar
-  page-width: full
-  tabs-placement: sidebar
+
+title: Editor e2e fixtures
+
 navigation:
-  - page: Welcome
-    path: docs/pages/welcome.mdx
-  - section: Guides
-    contents:
-      - page: Coming soon
-        path: docs/pages/guides-in-progress/coming-soon.mdx
-  - changelog: docs/changelog
-    title: Changelog
-    slug: changelog
-colors:
-  accent-primary:
-    light: "#008700"
-    dark: "#4ADE80"
-  background:
-    light: "#FFFFFF"
-    dark: "#111113"
-  card-background:
-    dark: "#1a1a1c"
-    light: "#FFFFFF"
-  border:
-    light: "#E5E7EB"
-    dark: "#222325"
-theme:
-  page-actions: toolbar
-  footer-nav: minimal
-  body: canvas
-  tabs: bubble
-  sidebar: minimal
-logo:
-  dark: docs/assets/logo-dark.svg
-  light: docs/assets/logo.svg
-  height: 20
-favicon: docs/assets/favicon.svg
-css:
-  - styles.css
-  - docs/assets/onboarding-theme.css
-typography:
-  headingsFont:
-    name: Inter
-  bodyFont:
-    name: Inter
-ai-search: {}
+  - page: Unknown MDX
+    path: ./pages/unknown-mdx.mdx
+    slug: unknown-mdx
+  - page: Runnable Endpoint
+    path: ./pages/runnable-endpoint.mdx
+    slug: runnable-endpoint
+  - page: FAQ Snippet
+    path: ./pages/faq-snippet.mdx
+    slug: faq-snippet
+  - page: Hidden Page
+    path: ./pages/hidden-page.mdx
+    slug: hidden-page
+    hidden: true
+  - page: Long Page
+    path: ./pages/long-page.mdx
+    slug: long-page
+  - page: XSS Payload
+    path: ./pages/xss-payload.mdx
+    slug: xss-payload
