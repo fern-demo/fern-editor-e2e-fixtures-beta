@@ -1,0 +1,27 @@
+name: fern-check
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+
+      - name: Install Fern CLI tool
+        run: npm install -g @fern-api/fern-api-beta
+
+      - name: Check API is valid
+        run: fern-beta check
+        env:
+          FERN_NO_VERSION_REDIRECTION: "true"

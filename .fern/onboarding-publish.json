@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "ccc27660042227dea332d5ef7366cd59a969eda0a9c3efa152008aa12ebd1c42",
+  "docsUrl": "https://fern-editor-smoke-test-beta.docs.dev.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
