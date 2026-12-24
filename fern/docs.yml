@@ -27,3 +27,7 @@ navigation:
   - page: XSS Payload
     path: ./pages/xss-payload.mdx
     slug: xss-payload
+  - section: Guides
+    contents:
+      - page: Lorem
+        path: ./docs/pages/guides-in-progress/lorem.mdx
