@@ -31,3 +31,5 @@ navigation:
     contents:
       - page: Lorem
         path: ./docs/pages/guides-in-progress/lorem.mdx
+      - page: suggestions
+        path: ./docs/pages/guides-in-progress/suggestions.mdx
