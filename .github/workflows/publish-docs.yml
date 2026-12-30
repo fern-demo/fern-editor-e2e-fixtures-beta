@@ -25,4 +25,5 @@ jobs:
         env:
           FERN_TOKEN: ${{ secrets.FERN_TOKEN }}
           FERN_NO_VERSION_REDIRECTION: "true"
+          FERN_FDR_ORIGIN: https://registry-dev2.buildwithfern.com
         run: fern-beta generate --docs --log-level debug
